@@ -1,0 +1,5 @@
+# English wedding header with family blessing
+
+Created using the built-in imagegen tool, editing the English-only header. Output: nikhil-rishitha-form-header-families.png, center-cropped and resized to 1600 x 400 for upload.
+
+Edit this wedding RSVP header into a new polished English-only version. In the empty area ABOVE the couple's names, add this exact small uppercase line: 'TOGETHER WITH OUR FAMILIES'. Use elegant widely spaced antique-gold serif capitals, centered, readable, tasteful and smaller than the names. Preserve the exact main names 'Nikhil & Rishitha', the exact date 'DECEMBER 18, 2026', the gold illustrated mandap on the left, lotus and leaves on the right, fine gold rules, warm ivory textured paper background and wine names. All text must be English. No Telugu, Hindi, Devanagari, or any other non-English lettering. Preserve the wide 4:1 banner design and balanced spacing with generous margins. No additional wording. A finished Google Forms header image, no mockup or external borders. Keep essential elements inside the middle 70 percent of image height to allow a clean 4:1 crop.

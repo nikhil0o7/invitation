@@ -1,0 +1,106 @@
+/* A ceremonial opening, a living rangoli, and a keepsake invitation deck. */
+.event-art-illustrated{height:190px;margin:0 auto 22px;isolation:isolate}
+.event-art-illustrated:before{width:152px;height:173px;bottom:0;top:auto;border:1px solid #a7814d20}
+.event-illustration-float{width:180px;height:180px;position:relative;transform-origin:50% 85%;z-index:1}
+.event-illustration{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 4px #634b3410)}
+.illustration-sparkle{position:absolute;top:28px;left:calc(50% + 68px);color:var(--gold);font-size:24px;z-index:2}
+.cinematic-motion .scene-active .event-card.visible .event-illustration-float{animation:illustration-sway 6s ease-in-out infinite}
+.cinematic-motion .scene-active .event-card.ochre.visible .event-illustration-float{animation-delay:-2s}
+.cinematic-motion .scene-active .event-card.wine.visible .event-illustration-float{animation-delay:-4s}
+.cinematic-motion .scene-active .event-card.visible .illustration-sparkle{animation:twinkle 3s ease-in-out infinite}
+.event-card:not(.visible) .event-illustration{opacity:1}
+@keyframes illustration-sway{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1.5deg)}}
+@media(max-width:700px){.event-art-illustrated{width:108px;height:136px;margin:0;grid-row:1/5}.event-art-illustrated:before{width:100px;height:119px}.event-illustration-float{width:118px;height:128px}.illustration-sparkle{font-size:17px;top:9px;left:auto;right:-5px}.event-card:has(.event-art-illustrated){grid-template-columns:minmax(0,1fr) 108px;column-gap:8px}.event-card:has(.event-art-illustrated) h3{font-size:clamp(26px,7.5vw,34px)}.event-card:has(.event-art-illustrated) .event-subtitle{font-size:13px}.event-card:has(.event-art-illustrated) .event-description{margin-top:22px}}
+.invitation-gates{position:fixed;inset:0;z-index:70;pointer-events:none;perspective:1400px;overflow:hidden}
+.gate{position:absolute;inset:0;width:50%;background:var(--wine);color:#d8b77e;backface-visibility:hidden;transition:transform 3.6s cubic-bezier(.68,0,.15,1) .6s;background-image:repeating-linear-gradient(90deg,transparent 0 34px,#d5b27a0a 35px 36px)}
+.gate-left{right:auto;transform-origin:left center;border-right:1px solid #d6b47770}
+.gate-right{left:50%;transform-origin:right center;border-left:1px solid #d6b47770}
+.gate-frame{position:absolute;inset:26px;border:1px solid #d6b47780;border-radius:50% 50% 0 0}
+.gate-frame:before{content:'';position:absolute;inset:14px;border:1px solid #d6b47740;border-radius:inherit}
+.gate-portrait{position:absolute;top:47%;left:50%;width:clamp(120px,21vw,260px);max-width:calc(100% - 38px);transform:translate(-50%,-50%);color:#e2c38e;text-align:center;opacity:.88}.gate-portrait svg{display:block;width:100%;height:auto;max-height:52svh;margin:auto}.gate-portrait-name{display:block;font-family:var(--serif);font-size:clamp(20px,2.8vw,34px);line-height:1.3;letter-spacing:1px;font-style:italic;margin-top:4px;color:#ecd5b0}
+.gate-seal{position:absolute;top:50%;left:50%;width:160px;height:160px;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid #d6b477;background:#69313c;outline:1px solid #d6b47750;outline-offset:9px;border-radius:50%;transform:translate(-50%,-50%);color:#e7cfa6;transition:opacity 1.1s ease .35s,transform 1.6s ease .35s}
+.gate-seal-initials{font-family:var(--serif);font-size:43px;font-style:italic}
+.gate-seal-caption{font-size:6px;letter-spacing:1.6px;margin-top:7px}
+.gates-open .gate-left{transform:rotateY(-105deg)}
+.gates-open .gate-right{transform:rotateY(105deg)}
+.gates-open .gate-seal{opacity:0;transform:translate(-50%,-50%) scale(.65) rotate(-20deg)}
+.gates-open .gate{transition:none;animation-duration:3.6s;animation-delay:.6s;animation-timing-function:cubic-bezier(.68,0,.15,1);animation-fill-mode:both}
+.gates-open .gate-left{animation-name:gate-swing-left}
+.gates-open .gate-right{animation-name:gate-swing-right}
+@keyframes gate-swing-left{from{transform:var(--gate-start-transform,translateX(0))}to{transform:rotateY(-105deg)}}
+@keyframes gate-swing-right{from{transform:var(--gate-start-transform,translateX(0))}to{transform:rotateY(105deg)}}
+.entrance-finished .invitation-gates{visibility:hidden}
+.petal-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;contain:strict}
+.floating-petal{position:absolute;left:var(--x);top:-30px;width:var(--size);height:calc(var(--size)*1.6);background:linear-gradient(130deg,#d4a361,#e7ca91);border-radius:70% 0 70% 20%;opacity:0;animation:petal-drift var(--duration) linear var(--delay) infinite;animation-play-state:paused}
+.floating-petal:nth-child(3n){background:linear-gradient(130deg,#a95d5f,#d5a18b)}
+.cinematic-motion .scene-active .floating-petal{animation-play-state:running}
+.quote-section>.petal-field{opacity:.65}
+.hero-copy,.palace-wrap{z-index:2}
+.cinematic-motion .palace-wrap{transform:translateY(var(--palace-y,0px)) rotate(var(--palace-turn,0deg));transform-origin:center 85%}
+.cinematic-motion .palace{animation:palace-arrival 2.4s cubic-bezier(.15,.65,.2,1) both;animation-delay:.35s}
+.cinematic-motion .hero-enter{animation-duration:1.4s;animation-delay:1s}
+.cinematic-motion h1 #groom{animation:name-arrival 1.8s cubic-bezier(.2,.7,.2,1) both;animation-delay:.5s}
+.cinematic-motion h1 #bride{animation:name-arrival 1.8s cubic-bezier(.2,.7,.2,1) both;animation-delay:.7s}
+.invitation-section{isolation:isolate;overflow:hidden;min-height:650px;display:flex;flex-direction:column;justify-content:center}
+.scroll-rangoli{position:absolute;top:50%;left:50%;width:min(90vw,760px);color:#a7814d;opacity:.13;z-index:-1;pointer-events:none;transform:translate(-50%,-50%)}
+.scroll-rangoli svg{display:block;width:100%}
+.word-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.15em;margin-bottom:-.15em;perspective:600px}
+.word-rise{display:inline-block}
+.cinematic-motion .reveal:not(.visible) .word-rise{transform:translateY(115%) rotateX(-35deg);opacity:0}
+.cinematic-motion .reveal.visible .word-rise{animation:word-arrival 1s cubic-bezier(.2,.75,.2,1) var(--word-delay) both}
+.cinematic-motion h2.reveal{transform:none;opacity:1}
+.cinematic-motion .countdown.visible>div{animation:countdown-arrival 1s cubic-bezier(.15,.8,.2,1) both}
+.cinematic-motion .countdown.visible>div:nth-of-type(2){animation-delay:.1s}
+.cinematic-motion .countdown.visible>div:nth-of-type(3){animation-delay:.2s}
+.cinematic-motion .countdown.visible>div:nth-of-type(4){animation-delay:.3s}
+.event-grid{perspective:1400px;align-items:stretch}
+.cinematic-motion .event-card{transform-origin:50% 90%;transition:opacity .9s ease,transform 1.2s cubic-bezier(.2,.75,.2,1),box-shadow .4s;box-shadow:0 10px 35px #5b432b08}
+.cinematic-motion .event-card:not(.visible){transform:translateY(100px) rotateX(22deg) rotateZ(calc((var(--card-index) - 1)*6deg));opacity:0}
+.cinematic-motion .event-card.visible{transform:translateY(0) rotateX(0) rotateZ(0)}
+.cinematic-motion .event-card.visible .event-art svg{animation:icon-arrival 1.4s cubic-bezier(.2,.75,.2,1) both}
+.cinematic-motion .event-card.visible .event-art svg path,.cinematic-motion .event-card.visible .event-art svg circle{stroke-dasharray:300;animation:ink-draw 2.4s ease both}
+.quote-section{isolation:isolate;min-height:430px;display:flex;flex-direction:column;justify-content:center}
+.quote-section>h2,.quote-section>.eyebrow,.quote-section>.quote-flower{z-index:2}
+.quote-orbit{border-radius:35%;width:640px;height:640px;transform:translate(-50%,-50%) rotate(var(--quote-turn,0deg));background:repeating-conic-gradient(from 0deg,#d7b9950a 0deg 1deg,transparent 1deg 15deg)}
+.quote-orbit:before{border-radius:30%;transform:rotate(22.5deg)}
+.quote-orbit:after{border-radius:40%;transform:rotate(-22.5deg)}
+.cinematic-motion .quote-flower.visible{animation:flower-turn 18s linear infinite;animation-play-state:paused}
+.cinematic-motion .scene-active .quote-flower.visible{animation-play-state:running}
+.cinematic-motion .travel-art.visible{transform:rotate(var(--postcard-turn,-3deg));transition:opacity .8s ease;box-shadow:10px 18px 0 #d5cbb826}
+.cinematic-motion .travel-art.visible .needle{animation:needle-rise 1.4s cubic-bezier(.2,.75,.2,1) both}
+.cinematic-motion .travel-art.visible .mountains{animation:mountain-rise 1.8s cubic-bezier(.2,.75,.2,1) both}
+.cinematic-motion .rsvp-form:not(.visible){transform:translateY(80px) rotate(3deg)}
+.cinematic-motion .rsvp-form.visible{transform:translateY(0) rotate(0);transition-duration:1.2s;box-shadow:0 16px 50px #5b432b08}
+@media(hover:hover) and (pointer:fine){.cinematic-motion .event-card.visible:hover{transform:translateY(-12px) rotateZ(-1deg);box-shadow:0 24px 40px #5b432b12}.button{position:relative;overflow:hidden}.button:before{content:'';position:absolute;inset:-50%;background:linear-gradient(110deg,transparent 40%,#f8f4eb25 50%,transparent 60%);transform:translateX(-100%);transition:transform .7s}.button:hover:before{transform:translateX(100%)}}
+@keyframes petal-drift{0%{opacity:0;transform:translate3d(0,-20px,0) rotate(0)}10%{opacity:.65}85%{opacity:.55}100%{opacity:0;transform:translate3d(var(--drift),100vh,0) rotate(var(--spin))}}
+@keyframes palace-arrival{from{opacity:0;clip-path:inset(100% 0 0);transform:translateY(35px) scale(.95)}to{opacity:1;clip-path:inset(0);transform:none}}
+@keyframes name-arrival{from{opacity:0;filter:blur(8px);transform:translateY(35px)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes word-arrival{from{transform:translateY(115%) rotateX(-35deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes countdown-arrival{from{opacity:0;transform:translateY(28px) rotateX(-60deg)}to{opacity:1;transform:none}}
+@keyframes icon-arrival{from{transform:scale(.4) rotate(-35deg)}to{transform:scale(1) rotate(0)}}
+@keyframes ink-draw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+@keyframes flower-turn{to{transform:rotate(360deg)}}
+@keyframes needle-rise{from{transform:translateY(180px)}to{transform:none}}
+@keyframes mountain-rise{from{transform:translateY(80px)}to{transform:none}}
+@media(max-width:700px){.cinematic-motion .event-grid{display:flex;flex-direction:column;gap:32px;padding-bottom:50px;perspective:none}.cinematic-motion .event-card{position:sticky;top:calc(24px + var(--card-index)*14px);z-index:calc(2 + var(--card-index));min-height:440px;box-shadow:0 -8px 30px #5b432b0a}.cinematic-motion .event-card.visible{transform:scale(var(--stack-scale,1));transform-origin:50% 0;transition:opacity .9s ease,box-shadow .4s}.cinematic-motion .event-card:not(.visible){transform:translateY(65px) rotateZ(3deg)}.invitation-section{min-height:590px}.scroll-rangoli{width:135vw;max-width:660px}.gate-frame{inset:14px}.gate-seal{width:130px;height:130px}.gate-seal-initials{font-size:36px}.gate-seal-caption{font-size:5px}.quote-section{min-height:370px}.quote-orbit{width:470px;height:470px}}
+.motion-paused .floating-petal{animation-play-state:paused!important;opacity:0}
+.motion-paused .palace-wrap,.motion-paused .travel-art{transform:none!important}
+.motion-paused .word-rise{animation:none!important;opacity:1!important;transform:none!important}
+.motion-paused .art-spark,.motion-paused .scroll-line:after{animation-play-state:paused}
+.motion-paused *,.motion-paused *:before,.motion-paused *:after{animation-play-state:paused!important}
+.motion-paused .hero-enter,.motion-paused .palace,.motion-paused h1 span,.motion-paused .countdown>div,.motion-paused .event-art svg,.motion-paused .needle,.motion-paused .mountains{animation:none!important;opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){.invitation-gates,.petal-field{display:none}.scroll-rangoli{transform:translate(-50%,-50%)!important}.quote-orbit{transform:translate(-50%,-50%)}.word-rise{opacity:1!important;transform:none!important}.cinematic-motion .event-card{position:relative;top:auto;transform:none!important}.cinematic-motion .palace-wrap,.cinematic-motion .travel-art{transform:none!important}}
+
+/* A tiny peek invites the guest to open the doors themselves. */
+.entrance-awaiting,.entrance-awaiting body{overflow:hidden}
+.entrance-awaiting .invitation-gates{pointer-events:auto;visibility:visible;display:block}
+.entrance-awaiting .gate{transition:none}
+.entrance-awaiting .gate-left{--peek:-4px;transform:translateX(-4px);animation:gate-peek 3.2s ease-in-out infinite}
+.entrance-awaiting .gate-right{--peek:4px;transform:translateX(4px);animation:gate-peek 3.2s ease-in-out infinite}
+@keyframes gate-peek{0%,100%{transform:translateX(0)}50%{transform:translateX(var(--peek))}}
+.gate-open-button{position:absolute;inset:0;z-index:3;width:100%;height:100%;border:0;background:transparent;color:#ecd5b0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:24px 20px max(11svh,calc(28px + env(safe-area-inset-bottom)));gap:12px;touch-action:manipulation}
+.gate-open-button:focus-visible{outline:2px solid #ecd5b0;outline-offset:-10px}
+.gates-open .gate-open-button{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s}
+.entrance-awaiting .music-toggle{visibility:hidden}
+@media(max-height:550px){.gate-portrait{top:39%}.gate-portrait svg{max-height:36svh}}
+@media(prefers-reduced-motion:reduce){.entrance-awaiting .invitation-gates{display:block}.entrance-awaiting .gate{animation:none;transform:none}.gates-open .gate{animation:none;transition:none}.gates-open .gate-seal{transition:none}}

@@ -1,0 +1,25 @@
+.event-art.event-art-doodle{height:140px;margin:0 auto 18px}
+.event-art.event-art-doodle:before{width:112px;height:125px;border:none}
+.event-art.event-art-doodle svg{width:120px;height:120px;overflow:visible}
+/* These little loops replace the line-drawing entrance used by the old icons. */
+.cinematic-motion .event-card.visible .event-art-doodle svg,
+.cinematic-motion .event-card.visible .event-art-doodle svg path,
+.cinematic-motion .event-card.visible .event-art-doodle svg circle{animation:none;stroke-dasharray:none}
+.event-doodle g{transform-box:fill-box;transform-origin:50% 90%}
+.doodle-hand{animation:doodle-wave 3.5s ease-in-out infinite}
+.doodle-bride-head{animation:doodle-nod 4s ease-in-out infinite}
+.doodle-wedding-bride{animation:doodle-nod 4s ease-in-out infinite reverse}
+.doodle-knot{animation:doodle-tie 3s ease-in-out infinite}
+.doodle-heart{transform-box:fill-box;transform-origin:center;animation:doodle-love 3s ease-in-out infinite}
+.doodle-spark{animation:doodle-love 3.5s ease-in-out infinite}
+.event-doodle .doodle-hand,.event-doodle .doodle-bride-head,.event-doodle .doodle-wedding-bride,.event-doodle .doodle-knot,.event-doodle .doodle-heart,.event-doodle .doodle-spark{animation-play-state:paused}
+.cinematic-motion .scene-active .event-doodle .doodle-hand,.cinematic-motion .scene-active .event-doodle .doodle-bride-head,.cinematic-motion .scene-active .event-doodle .doodle-wedding-bride,.cinematic-motion .scene-active .event-doodle .doodle-knot,.cinematic-motion .scene-active .event-doodle .doodle-heart,.cinematic-motion .scene-active .event-doodle .doodle-spark{animation-play-state:running}
+@keyframes doodle-wave{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes doodle-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(3deg)}}
+@keyframes doodle-tie{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes doodle-love{0%,100%{opacity:.5;transform:scale(.9)}50%{opacity:1;transform:scale(1.1)}}
+@media(max-width:700px){.event-art.event-art-doodle{width:85px;height:105px;margin:0}.event-art.event-art-doodle:before{width:85px;height:100px}.event-art.event-art-doodle svg{width:91px;height:100px}}
+@media(prefers-reduced-motion:reduce){.event-doodle *{animation:none!important}}
+
+/* Keep the Haldi pair positioned from the SVG canvas origin when scaled. */
+.event-doodle .haldi-character{transform-box:view-box;transform-origin:0 0}

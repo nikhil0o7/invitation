@@ -1,0 +1,8 @@
+{
+  "name": "a-wedding-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node server.mjs --dev", "start": "node server.mjs", "test": "node --test", "setup:rsvp": "node scripts/setup-rsvp.mjs", "check:rsvp": "node scripts/check-rsvp.mjs" },
+  "engines": { "node": ">=20" }
+}
